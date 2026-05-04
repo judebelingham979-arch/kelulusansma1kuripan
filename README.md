@@ -1,0 +1,1 @@
+# kelulusansma1kuripan
